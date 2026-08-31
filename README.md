@@ -1,3 +1,5 @@
+
+
 # notion-watchlistarr
 Download media (via Radarr & Sonarr) directly from your watchlist in Notion.  
 P.S. Take a look at [Notion Watchlist](https://nwatchlist.notion.site/nwatchlist/Hello-there-00e5ce7685794744af0b6198d2147ae3) for managing your watchlist in Notion.
@@ -43,7 +45,7 @@ There are 2 ways to run Notion Watchlistarr.
 - Docker
 
 ## Executable
->**NOTE** Depending upon the location of the exe, you may need to run it as administator
+>**NOTE** Depending upon the location of the exe, you may need to run it as administrator
 
 The executable requires a .env file in the same directory from which it reads the following values:
 | Env | Value | Default |
@@ -139,4 +141,3 @@ go mod download
 ```
 go run cmd/notionwatchlistarr/main.go
 ```
-
